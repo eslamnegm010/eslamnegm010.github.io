@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eslam Negm (إسلام نجم) · Software Engineer</title>
-<meta name="description" content="Eslam Negm (إسلام نجم), Software Engineer building mobile apps with Flutter & Dart. Eight production apps on the App Store and Google Play: games, enterprise, events, social and commerce.">
+<meta name="description" content="Eslam Negm (إسلام نجم), Software Engineer building mobile apps with Flutter & Dart. Eight production apps on the App Store and Google Play: games, enterprise, events, social and commerce. Founder of Spokaly.">
 <meta name="author" content="Eslam Negm">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#070b14">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eslam Negm">
 <meta property="og:title" content="Eslam Negm · Software Engineer">
-<meta property="og:description" content="Eslam Negm, Software Engineer building mobile apps with Flutter & Dart. Eight production apps on the App Store and Google Play: games, enterprise, events, social and commerce.">
+<meta property="og:description" content="Eslam Negm, Software Engineer building mobile apps with Flutter & Dart. Eight production apps on the App Store and Google Play: games, enterprise, events, social and commerce. Founder of Spokaly.">
 <meta property="og:image" content="https://eslamnegm.is-a.dev/og.jpg?v=4">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -21,9 +21,9 @@
 <link rel="canonical" href="https://eslamnegm.is-a.dev/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Eslam Negm · Software Engineer">
-<meta name="twitter:description" content="Eslam Negm, Software Engineer building mobile apps with Flutter & Dart. Eight production apps on the App Store and Google Play: games, enterprise, events, social and commerce.">
+<meta name="twitter:description" content="Eslam Negm, Software Engineer building mobile apps with Flutter & Dart. Eight production apps on the App Store and Google Play: games, enterprise, events, social and commerce. Founder of Spokaly.">
 <meta name="twitter:image" content="https://eslamnegm.is-a.dev/og.jpg?v=4">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Eslam Negm","alternateName":"إسلام نجم","jobTitle":"Software Engineer","url":"https://eslamnegm.is-a.dev/","image":"https://eslamnegm.is-a.dev/img/me.jpg","address":{"@type":"PostalAddress","addressCountry":"EG"},"knowsAbout":["Flutter","Dart","Mobile application development","iOS","Android"],"sameAs":["https://github.com/eslamnegm010","https://www.linkedin.com/in/eslam-negm-37b03b3b8/","https://www.facebook.com/eSlam.neGm.Em"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Eslam Negm","alternateName":"إسلام نجم","jobTitle":"Software Engineer","url":"https://eslamnegm.is-a.dev/","image":"https://eslamnegm.is-a.dev/img/me.jpg","address":{"@type":"PostalAddress","addressCountry":"EG"},"knowsAbout":["Flutter","Dart","Mobile application development","iOS","Android","TypeScript","Cloudflare Workers","AI-assisted development"],"sameAs":["https://github.com/eslamnegm010","https://www.linkedin.com/in/eslam-negm-37b03b3b8/","https://www.facebook.com/eSlam.neGm.Em"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Eslam Negm","alternateName":["إسلام نجم","Eslam Negm · Software Engineer"],"url":"https://eslamnegm.is-a.dev/"}</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
@@ -625,6 +625,126 @@ html.sheet-lock, html.sheet-lock body { overflow: hidden; }
 .job .apps img { width: 30px; height: 30px; border-radius: 8px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font: 500 0.74rem/1 var(--mono); padding: 7px 10px; border-radius: 7px; border: 1px solid var(--line); color: var(--ink); background: var(--surface); }
+/* on the web: products and sites, each with its own colours; a browser window plus a phone, not the app deck */
+.wp { --a: #f2c94c; position: relative; display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 36px clamp(28px, 4vw, 60px); align-items: center; padding: clamp(22px, 4vw, 52px); border-radius: 28px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--a) 22%, var(--line)); }
+.wp-sp { background: radial-gradient(70% 90% at 100% 0%, rgba(242, 201, 76, .13), transparent 60%), linear-gradient(150deg, #0c3b40, #08262c 60%, #071b21); }
+.wp-as { --a: #d1a24f; grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); background: radial-gradient(70% 90% at 0% 0%, rgba(209, 162, 79, .14), transparent 60%), linear-gradient(210deg, #123a2c, #0b241c 60%, #081a15); }
+.wp-as .wp-tx { order: 2; }
+.wp-tx { display: grid; gap: 16px; min-width: 0; }
+.wp-id { display: flex; gap: 14px; align-items: center; }
+.wp-id img { width: 58px; height: 58px; border-radius: 16px; flex: none; }
+.wp-id h3 { font-size: clamp(1.7rem, 3.2vw, 2.5rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.05; }
+.wp-id .kind { margin-top: 4px; color: #a9bfc0; }
+.wp-role { justify-self: start; font: 500 .74rem/1 var(--mono); padding: 7px 11px; border-radius: 999px; color: var(--a); border: 1px solid color-mix(in srgb, var(--a) 45%, transparent); background: color-mix(in srgb, var(--a) 10%, transparent); }
+:root[lang="ar"] .wp-role, :root[lang="ar"] .wp-num span { font-family: var(--body); font-size: .82rem; }
+.wp-tx > p { color: #cfdcdc; }
+:root[lang="ar"] .wp-tx > p { line-height: 1.8; }
+.wp-num { display: flex; flex-wrap: wrap; gap: 8px 26px; }
+.wp-num div { display: grid; gap: 3px; }
+.wp-num b { font: 800 1.7rem/1 "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: -.03em; color: #fff; }
+.wp-num span { font: 500 .74rem/1.3 var(--mono); color: #a9bfc0; }
+.wp .btn { justify-self: start; background: var(--a); border-color: var(--a); color: #10211f; }
+.wp .btn svg { width: 14px; height: 14px; }
+.wp-view { position: relative; min-width: 0; padding-bottom: 34px; }
+.wp-as .wp-view { padding-bottom: 0; }
+.bw { display: block; border-radius: 14px; overflow: hidden; background: #0d1a1c; border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 36px 70px -34px #000; }
+.bw-bar { display: flex; align-items: center; gap: 6px; padding: 10px 12px; direction: ltr; }
+.bw-bar i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255, 255, 255, .2); }
+.bw-bar span { margin-inline: 10px auto; font: 500 .7rem/1 var(--mono); color: #b9c9c9; padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, .07); }
+.bw-in { position: relative; aspect-ratio: 16 / 10; background: #14383b; overflow: hidden; }
+.bw-in img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: opacity .45s; }
+.wp-ph { position: absolute; inset-inline-end: -6px; bottom: 0; width: 23%; max-width: 150px; border-radius: 20px; border: 4px solid #05090f; overflow: hidden; box-shadow: 0 26px 50px -18px #000, 0 0 0 1px rgba(255, 255, 255, .18); }
+.wp-ph img { display: block; width: 100%; height: auto; }
+.wp-langs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; justify-content: center; }
+.wp-langs button { font: 600 .82rem/1 "Instrument Sans", "IBM Plex Sans Arabic", system-ui, sans-serif; padding: 10px 14px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .05); color: #d7e2dc; cursor: pointer; transition: background-color .25s, color .25s, border-color .25s; }
+.wp-langs button:hover { border-color: var(--a); }
+.wp-langs button[aria-pressed="true"] { background: var(--a); border-color: var(--a); color: #10211f; }
+/* Spokaly system map */
+.sys { grid-column: 1 / -1; border-top: 1px solid rgba(255, 255, 255, .12); padding-top: 26px; display: grid; gap: 18px; }
+.sys-h { display: grid; gap: 4px; }
+.sys-h b { font: 700 1.1rem/1.3 var(--display); }
+.sys-h span { color: #a9bfc0; font-size: .94rem; }
+.sys-m { display: grid; grid-template-columns: minmax(0, .8fr) 54px minmax(0, 1.1fr) 54px minmax(0, 2.1fr); align-items: center; }
+.sn { border: 1px solid rgba(255, 255, 255, .14); background: rgba(4, 18, 22, .5); border-radius: 14px; padding: 13px 15px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.sn b { font: 600 .82rem/1.3 var(--mono); color: #fff; }
+:root[lang="ar"] .sn b { font-family: var(--body); font-size: .92rem; }
+:root[lang="ar"] .sec-head h2 { line-height: 1.3; }
+.sn span { font-size: .82rem; line-height: 1.45; color: #a9bfc0; }
+.sn.hot { border-color: color-mix(in srgb, var(--a) 55%, transparent); background: color-mix(in srgb, var(--a) 9%, rgba(4, 18, 22, .5)); }
+.sn.hot b { color: var(--a); }
+.sn4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.sl { position: relative; height: 2px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .28) 0 5px, transparent 5px 10px); }
+.sl::after { content: ""; position: absolute; top: -3px; left: 0; width: 8px; height: 8px; border-radius: 50%; background: var(--a); box-shadow: 0 0 12px var(--a); animation: slflow 2.2s linear infinite; }
+:root[dir="rtl"] .sl::after { animation-direction: reverse; }
+.sl:nth-of-type(2)::after { animation-delay: 1.1s; }
+@keyframes slflow { 0% { left: 0; opacity: 0; } 15%, 85% { opacity: 1; } 100% { left: calc(100% - 8px); opacity: 0; } }
+
+/* ai-dev-workflow: the loop lights up step by step */
+.wf { border: 1px solid var(--line); border-radius: 28px; background: radial-gradient(60% 80% at 50% 0%, rgba(125, 156, 255, .1), transparent 70%), var(--surface); padding: clamp(22px, 4vw, 44px); display: grid; gap: 30px; }
+.wf-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; align-items: end; }
+.wf-top h3 { font: 700 clamp(1.3rem, 2.6vw, 1.8rem)/1.2 var(--mono); letter-spacing: -.03em !important; margin-top: 10px; }
+.wf-top p { color: var(--muted); margin-top: 10px; max-width: 64ch; }
+.wf-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.wf-steps li { position: relative; border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 6px; align-content: start; background: var(--bg); }
+.wf-steps li::after { content: ""; position: absolute; inset: -1px; border-radius: inherit; border: 1.5px solid var(--accent); box-shadow: 0 0 34px -10px var(--accent), inset 0 0 30px -18px var(--accent); opacity: 0; pointer-events: none; animation: wfon 10s linear infinite; animation-delay: calc(var(--i) * 2s); }
+@keyframes wfon { 0% { opacity: 0; } 3%, 18% { opacity: 1; } 24%, 100% { opacity: 0; } }
+.wf-steps em { font: 500 .72rem/1 var(--mono); color: var(--accent); }
+.wf-steps b { font: 700 1.04rem/1.3 var(--display); }
+.wf-steps span { color: var(--muted); font-size: .88rem; line-height: 1.5; }
+.wf-cmd { direction: ltr; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; background: #05080f; border: 1px solid var(--line); border-radius: 14px; padding: 8px 8px 8px 18px; }
+.wf-cmd code { font: 500 .82rem/1.6 var(--mono); color: #d6deef; overflow-x: auto; white-space: nowrap; scrollbar-width: none; text-align: left; }
+.wf-cmd code::before { content: "$ "; color: #22c55e; }
+.wf-cmd button { font: 600 .82rem/1 var(--body); padding: 12px 16px; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.wf-cmd button:hover { border-color: var(--accent); }
+.wf-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--muted); font-size: .9rem; }
+#ai .repo { margin-top: -20px; }
+
+/* games: covers that play on hover */
+.gms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.gm { --g: #3fd6e8; display: grid; grid-template-rows: auto 1fr; color: var(--ink); text-decoration: none; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); transition: transform .35s var(--ease), border-color .3s, box-shadow .3s; }
+.gm:hover { transform: translateY(-5px); border-color: var(--g); box-shadow: 0 30px 60px -34px var(--g); }
+.gm-art { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #05070d; }
+.gm-art img, .gm-art video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease), opacity .4s; }
+.gm:hover .gm-art img { transform: scale(1.05); }
+.gm-art video { opacity: 0; }
+.gm-art video.on { opacity: 1; }
+.gm-tx { padding: 18px 20px 20px; display: grid; gap: 8px; grid-template-rows: auto 1fr auto; }
+.gm-tx h3 { font-size: 1.25rem; font-weight: 800; letter-spacing: -.02em; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
+.gm-tx h3 small { font: 500 .7rem/1 var(--mono); letter-spacing: 0; color: var(--g); padding: 5px 8px; border-radius: 6px; background: color-mix(in srgb, var(--g) 14%, transparent); }
+:root[lang="ar"] .gm-tx h3 small { font-family: var(--body); font-size: .76rem; }
+.gm-tx p { color: var(--muted); font-size: .93rem; }
+.gm-play { display: inline-flex; align-items: center; gap: 8px; font: 600 .9rem/1 var(--body); color: var(--g); margin-top: 6px; }
+.gm-play svg { width: 13px; height: 13px; }
+
+@media (min-width: 641px) and (max-width: 800px) { .top nav { gap: 0; } .top nav a { padding: 7px 5px; font-size: .8rem; } .top-in { gap: 10px; } }
+@media (max-width: 960px) {
+  .wp, .wp-as { grid-template-columns: minmax(0, 1fr); }
+  .wp-as .wp-tx { order: 0; }
+  .sys-m { grid-template-columns: minmax(0, 1fr); justify-items: stretch; }
+  .sl { width: 2px; height: 30px; margin-inline: auto; background: repeating-linear-gradient(180deg, rgba(255, 255, 255, .28) 0 5px, transparent 5px 10px); }
+  .sl::after, :root[dir="rtl"] .sl::after { left: -3px; top: 0; animation-name: slflowy; animation-direction: normal; }
+  @keyframes slflowy { 0% { top: 0; opacity: 0; } 15%, 85% { opacity: 1; } 100% { top: calc(100% - 8px); opacity: 0; } }
+  .wf-top { grid-template-columns: minmax(0, 1fr); }
+  .wf-top .btn { justify-self: start; }
+  .wf-steps { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .wf-steps li { grid-template-columns: 34px minmax(0, 1fr); gap: 2px 8px; padding: 14px; }
+  .wf-steps em { grid-row: 1 / 3; padding-top: 5px; }
+  .gms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .wp { padding: 22px 18px; border-radius: 24px; }
+  .wp-ph { width: 27%; border-width: 3px; border-radius: 15px; inset-inline-end: -4px; }
+  .bw-bar { padding: 8px 10px; }
+  .sn4 { gap: 8px; }
+  .sn { padding: 11px 12px; }
+  .wf { border-radius: 24px; padding: 22px 18px; }
+  .gms { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sl::after, .wf-steps li::after { animation: none; }
+  .gm, .gm-art img { transition: none; }
+}
+
 /* skills lab: each skill chip plays its own scene */
 .fl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: dense; gap: 16px; }
 .fl-t { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 12px 12px 18px; display: grid; gap: 14px; align-content: start; transition: border-color .3s; }
@@ -1070,6 +1190,46 @@ html.sheet-lock, html.sheet-lock body { overflow: hidden; }
 .k-ship .jn { position: absolute; z-index: 3; font-size: 9.5px; color: var(--bad); white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) { .fl-v *, .fl-v *::before, .fl-v *::after { transition: none !important; animation: none !important; } }
+/* web */
+.fl-t.w3 { grid-column: 1 / -1; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; align-items: center; padding-bottom: 12px; }
+@media (max-width: 960px) { .fl-t.w3 { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-bottom: 18px; } }
+.k-web .lr { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 24px; height: 100%; align-items: center; }
+.k-web .rt { display: grid; justify-items: center; gap: 12px; min-width: 0; }
+.k-web .nds { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.k-web .nw { padding: 8px 12px; display: grid; gap: 2px; justify-items: center; font-size: 10.5px; color: #fff; transition: border-color .4s, box-shadow .4s; }
+.k-web .nw small { font-size: 9px; color: var(--mu); }
+.k-web .nw.on { border-color: #f6821f; box-shadow: 0 0 22px -8px #f6821f; }
+.k-web .nw svg { width: 24px; height: 24px; color: #f6821f; }
+.k-web .cf { display: flex; align-items: center; gap: 9px; width: 100%; max-width: 210px; padding: 12px; font-size: 11px; color: #fff; }
+.k-web .cf i { width: 18px; height: 18px; border-radius: 5px; border: 2px solid #3a4766; display: grid; place-items: center; font-style: normal; font-size: 11px; color: transparent; transition: all .3s; }
+.k-web .cf i.on { background: var(--ok); border-color: var(--ok); color: #052e16; }
+.k-web .use { position: relative; width: 100%; height: 14px; border-radius: 7px; background: #1c2742; overflow: hidden; }
+.k-web .use i { position: absolute; inset: 0 auto 0 0; width: 22%; border-radius: 7px; background: linear-gradient(90deg, var(--ok), var(--wa)); transition: width 1.1s var(--ease); }
+.k-web .use i[data-s="a"] { width: 70%; } .k-web .use i[data-s="b"] { width: 85%; background: linear-gradient(90deg, var(--wa), var(--bad)); }
+.k-web .marks { width: 100%; display: grid; gap: 5px; font-size: 10px; }
+@container (max-width: 560px) {
+  .k-web .lr { grid-template-columns: minmax(0, 1fr); gap: 10px; align-content: center; }
+  .k-web .code { font-size: 9.5px; padding: 6px 9px; }
+  .k-web .code .hd { display: none; }
+  .k-web .rt { gap: 8px; }
+  .k-web .nw { padding: 6px 9px; }
+  .k-web .nw svg { width: 18px; height: 18px; }
+}
+.k-ui .map { position: absolute; inset: 0; background: #16213a; }
+.k-ui .map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.k-ui .map path { fill: none; stroke: #2a3a5e; stroke-width: 5; stroke-linecap: round; }
+.k-ui .map .rt2 { stroke: #54c5f8; stroke-width: 3; stroke-dasharray: 220; stroke-dashoffset: 220; transition: stroke-dashoffset 1.2s ease; }
+.k-ui .map .rt2.on { stroke-dashoffset: 0; }
+.k-ui .map .pin { position: absolute; width: 22px; height: 22px; margin: -24px 0 0 -11px; border-radius: 50% 50% 50% 4px; rotate: -45deg; background: #ea4335; border: 5px solid #ea4335; box-shadow: inset 0 0 0 6px #fff; }
+.k-ui .map .meb { position: absolute; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: #4285f4; border: 2px solid #fff; }
+.k-ship .gld { display: flex; justify-content: center; gap: 14px; }
+.k-ship .gld > div { display: grid; justify-items: center; gap: 6px; }
+.k-ship .gld .ph { --pw: 72px; --phh: 122px; }
+.k-ship .gld .scr { padding: 16px 5px 5px; gap: 4px; }
+.k-ship .gld .row { padding: 4px; } .k-ship .gld .row img { width: 13px; height: 13px; }
+.k-ship .gld .dif .scr { background: #05080f; }
+.k-ship .gld .dif .row { background: transparent; border: 1px dashed #24304d; } .k-ship .gld .dif .row > * { opacity: .12; }
+
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .fact { border-top: 2px solid var(--ink); padding-top: 14px; display: grid; gap: 6px; align-content: start; }
 .fact b { font: 600 1.02rem/1.35 var(--display); }
@@ -1297,9 +1457,11 @@ footer { color: var(--muted); font-size: 0.85rem; display: flex; justify-content
     <a class="mark" href="#top">eslam<span>.</span>negm</a>
     <nav aria-label="Sections" id="nav">
       <a href="#work" data-sec="work" data-t="nav.work">Work</a>
+      <a href="#web" data-sec="web" data-t="nav.web">Web</a>
       <a href="#capabilities" data-sec="capabilities" data-t="nav.caps">What I do</a>
       <a href="#experience" data-sec="experience" data-t="nav.exp">Experience</a>
       <a href="#skills" data-sec="skills" data-t="nav.skills">Skills</a>
+      <a href="#games" data-sec="games" data-t="nav.games">Games</a>
       <a href="#contact" data-sec="contact" class="cta" data-t="nav.contact">Contact</a>
     </nav>
     <div class="lang" id="lang" role="group" aria-label="Language">
@@ -1356,6 +1518,57 @@ footer { color: var(--muted); font-size: 0.85rem; display: flex; justify-content
     <div id="chapters"></div>
   </section>
 
+  <section id="web" class="block">
+    <div class="sec-head rise">
+      <div class="label" data-t="web.label">On the web</div>
+      <h2 data-t="web.title">Products and sites I build end to end</h2>
+      <p data-t="web.sub">Beyond the stores, I plan the system, build it and keep it online.</p>
+    </div>
+    <article class="wp wp-sp rise">
+      <div class="wp-tx">
+        <div class="wp-role" data-t="sp.role">Founder</div>
+        <div class="wp-id"><img src="img/spokaly-icon.webp" alt="" width="58" height="58" loading="lazy"><div><h3>Spokaly</h3><div class="kind" data-t="sp.kind">Free English learning platform for Arabic speakers</div></div></div>
+        <p data-t="sp.desc">Listening-first lessons from A1 to C2, a podcast, job interviews and Sada, a voice community where learners can post without their real name. Every lesson is open, with no account needed.</p>
+        <div class="wp-num"><div><b>489</b><span data-t="sp.n1">lessons</span></div><div><b>75</b><span data-t="sp.n2">podcast episodes</span></div><div><b>143</b><span data-t="sp.n3">interviews</span></div></div>
+        <a class="btn" href="https://spokaly.com/" target="_blank" rel="noopener"><span data-t="sp.btn">Visit spokaly.com</span></a>
+      </div>
+      <div class="wp-view">
+        <div class="bw"><div class="bw-bar" aria-hidden="true"><i></i><i></i><i></i><span>spokaly.com</span></div><div class="bw-in"><img src="img/spokaly-web.webp" alt="Spokaly home page" loading="lazy" decoding="async"></div></div>
+        <div class="wp-ph"><img src="img/spokaly-phone.webp" alt="A Spokaly lesson on a phone" width="480" height="1039" loading="lazy" decoding="async"></div>
+      </div>
+      <div class="sys">
+        <div class="sys-h"><b data-t="sys.t">Designed before the first line of code</b><span data-t="sys.s">The whole platform runs on Cloudflare's free tiers, at zero running cost.</span></div>
+        <div class="sys-m">
+          <div class="sn"><b data-t="sys.a">Browser</b><span data-t="sys.a2">Google sign-in, Turnstile, hash-named files cached for good</span></div>
+          <i class="sl" aria-hidden="true"></i>
+          <div class="sn hot"><b data-t="sys.b">One Worker</b><span data-t="sys.b2">Site, API and role-based admin, with an audit log and Cron Triggers that watch usage</span></div>
+          <i class="sl" aria-hidden="true"></i>
+          <div class="sn4">
+            <div class="sn"><b data-t="sys.c">D1 · core</b><span data-t="sys.c2">Accounts, content, community</span></div>
+            <div class="sn"><b data-t="sys.d">D1 · progress</b><span data-t="sys.d2">Each learner's progress, kept apart</span></div>
+            <div class="sn"><b data-t="sys.e">R2 · public</b><span data-t="sys.e2">Lesson audio straight from the CDN</span></div>
+            <div class="sn"><b data-t="sys.f">R2 · private</b><span data-t="sys.f2">Voice posts, only through the Worker</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="wp wp-as rise">
+      <div class="wp-view">
+        <div class="bw"><div class="bw-bar" aria-hidden="true"><i></i><i></i><i></i><span id="as-url">alasalaexport.com/en</span></div><div class="bw-in"><img id="as-img" src="img/asalah-en.webp" alt="Asalah EG home page" loading="lazy" decoding="async"></div></div>
+        <div class="wp-langs" id="as-langs" role="group" aria-label="Asalah EG languages">
+          <button type="button" data-l="ar" lang="ar" aria-pressed="false">العربية</button><button type="button" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" data-l="fr" lang="fr" aria-pressed="false">Français</button><button type="button" data-l="tr" lang="tr" aria-pressed="false">Türkçe</button><button type="button" data-l="el" lang="el" aria-pressed="false">Ελληνικά</button>
+        </div>
+      </div>
+      <div class="wp-tx">
+        <div class="wp-role" data-t="as.role">Client website</div>
+        <div class="wp-id"><img src="img/asalah-icon.webp" alt="" width="58" height="58" loading="lazy"><div><h3>Asalah EG</h3><div class="kind" data-t="as.kind">B2B export website for an Egyptian loofah company</div></div></div>
+        <p data-t="as.desc">A catalog in five languages that brings wholesale buyers straight to WhatsApp. The owner runs products, photos and videos from a full admin dashboard, and media is compressed in the browser before upload.</p>
+        <div class="chips"><span class="chip">Astro SSR</span><span class="chip">TypeScript</span><span class="chip">Cloudflare Workers</span><span class="chip">Firestore</span><span class="chip">R2</span><span class="chip">Vitest</span></div>
+        <a class="btn" href="https://alasalaexport.com/" target="_blank" rel="noopener"><span data-t="as.btn">Visit alasalaexport.com</span></a>
+      </div>
+    </article>
+  </section>
+
   <section id="capabilities" class="block">
     <div class="sec-head rise">
       <div class="label" data-t="caps.label">What I do</div>
@@ -1365,10 +1578,31 @@ footer { color: var(--muted); font-size: 0.85rem; display: flex; justify-content
     <div class="caps" id="caps"></div>
   </section>
 
-  <section class="block" aria-label="Open source">
+  <section id="ai" class="block">
+    <div class="sec-head rise">
+      <div class="label" data-t="ai.label">Open source</div>
+      <h2 data-t="ai.title">How I build with AI</h2>
+      <p data-t="ai.sub">AI makes me faster. A fixed process keeps the quality. I published mine for anyone to use.</p>
+    </div>
+    <article class="wf rise">
+      <div class="wf-top">
+        <div><div class="label" data-t="wf.label">Claude Code skill</div><h3 dir="ltr">ai-dev-workflow</h3>
+          <p data-t="wf.desc">Makes AI agents ship code like a careful senior team: the one who writes the code never approves it.</p></div>
+        <a class="btn" href="https://github.com/eslamnegm010/ai-dev-workflow" target="_blank" rel="noopener" data-t="oss.btn">View on GitHub</a>
+      </div>
+      <ol class="wf-steps">
+        <li style="--i:0"><em>01</em><b data-t="wf.1">Plan</b><span data-t="wf.1s">A planner agent writes the task down, gaps included.</span></li>
+        <li style="--i:1"><em>02</em><b data-t="wf.2">Implement</b><span data-t="wf.2s">A fresh agent builds exactly that plan, with tests.</span></li>
+        <li style="--i:2"><em>03</em><b data-t="wf.3">Quality gate</b><span data-t="wf.3s">The whole repo is checked, and golden tests compare screens to the design.</span></li>
+        <li style="--i:3"><em>04</em><b data-t="wf.4">Review</b><span data-t="wf.4s">An independent agent reads only the pushed PR.</span></li>
+        <li style="--i:4"><em>05</em><b data-t="wf.5">Merge and hand off</b><span data-t="wf.5s">Status files are updated, so the next session picks up from there.</span></li>
+      </ol>
+      <div class="wf-cmd"><code id="wf-code" tabindex="0">curl -fsSL https://raw.githubusercontent.com/eslamnegm010/ai-dev-workflow/main/install.sh | bash</code><button type="button" id="wf-copy" data-t="c.copy">Copy</button></div>
+      <div class="wf-tools"><span data-t="wf.tools">Tools I use:</span><span class="chip">Claude Code</span><span class="chip">Antigravity (Gemini CLI)</span><span class="chip">Codex</span><span class="chip">GitHub Copilot</span></div>
+    </article>
     <article class="repo rise">
       <div>
-        <div class="label" data-t="oss.label">Open source · Flutter app</div>
+        <div class="label" data-t="oss.label">Flutter app</div>
         <h3>reminder_App</h3>
         <p data-t="oss.desc">Time and location based reminders with Flutter Map, Geolocator and local notifications. Fully offline with Hive and SharedPreferences, complete EN/AR localization and adaptive RTL layouts. Clean Architecture, feature-first, Cubit.</p>
       </div>
@@ -1396,6 +1630,19 @@ footer { color: var(--muted); font-size: 0.85rem; display: flex; justify-content
         </div>
       </div>
       <div class="job rise">
+        <div class="when" data-t="job3.when"><b>Current</b>Jan 2026 – Present</div>
+        <div>
+          <h3 data-t="job3.title">Flutter Developer · Self-employed</h3>
+          <div class="where" data-t="job3.where">My own products and client work</div>
+          <ul data-t="job3.list">
+            <li>Design, build and publish social products on my own, from the idea to the store: Hazzoura, a trivia game for the Gulf, and Ansaby, a family social app.</li>
+            <li>Founded Spokaly, a free English learning platform for Arabic speakers, and run its system, content and community.</li>
+            <li>Build client websites from design to launch, most recently Asalah EG, an export website in five languages.</li>
+          </ul>
+          <div class="apps"><img src="img/hazzoura-icon.webp" alt="Hazzoura"><img src="img/ansaby-icon.webp" alt="Ansaby"><img src="img/spokaly-icon.webp" alt="Spokaly"><img src="img/asalah-icon.webp" alt="Asalah EG"></div>
+        </div>
+      </div>
+      <div class="job rise">
         <div class="when" data-t="job2.when">Oct 2023 – Dec 2023</div>
         <div>
           <h3 data-t="job2.title">Flutter Developer Intern · Instant Software Solutions</h3>
@@ -1420,6 +1667,28 @@ footer { color: var(--muted); font-size: 0.85rem; display: flex; justify-content
       <div class="fact rise"><div class="label" data-t="f1.k">Education</div><b data-t="f1.b">Computer Science &amp; Information Systems</b><span data-t="f1.s">Higher Institute for Computer Science, New Cairo · 2019 – 2023</span></div>
       <div class="fact rise"><div class="label" data-t="f2.k">Languages</div><b data-t="f2.b">Arabic, native</b><span data-t="f2.s">English, intermediate</span></div>
       <div class="fact rise"><div class="label" data-t="f3.k">Based in</div><b data-t="f3.b">Cairo, Egypt</b><span data-t="f3.s">Remote or on-site</span></div>
+    </div>
+  </section>
+
+  <section id="games" class="block">
+    <div class="sec-head rise">
+      <div class="label" data-t="gm.label">Side projects</div>
+      <h2 data-t="gm.title">And I make games</h2>
+      <p data-t="gm.sub">Browser games in Three.js, built with the same AI workflow. Free, in 12 languages, on phone and desktop.</p>
+    </div>
+    <div class="gms">
+      <a class="gm rise" style="--g:#3fd6e8" href="https://eslamnegm.is-a.dev/chrono-maze/" target="_blank" rel="noopener">
+        <div class="gm-art"><img src="img/game-chrono.webp" alt="" loading="lazy" decoding="async"><video data-src="img/game-chrono.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <div class="gm-tx"><h3>Chrono Strike <small data-t="gm.1t">3D shooter</small></h3><p data-t="gm.1">Time only moves when you move. Solo waves, online co-op and duels over peer-to-peer WebRTC, with 430+ automated tests.</p><span class="gm-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span data-t="gm.play">Play now</span></span></div>
+      </a>
+      <a class="gm rise" style="--g:#ffc629" href="https://eslamnegm.is-a.dev/swat-breacher/" target="_blank" rel="noopener">
+        <div class="gm-art"><img src="img/game-swat.webp" alt="" loading="lazy" decoding="async"><video data-src="img/game-swat.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <div class="gm-tx"><h3>SWAT Breacher <small data-t="gm.2t">2.5D tactical</small></h3><p data-t="gm.2">Breach the door in slow motion, then clear the room. 125 levels, with co-op and race modes for two players.</p><span class="gm-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span data-t="gm.play">Play now</span></span></div>
+      </a>
+      <a class="gm rise" style="--g:#f0644b" href="https://eslamnegm.is-a.dev/kage-no-kagami/" target="_blank" rel="noopener">
+        <div class="gm-art"><img src="img/game-kage.webp" alt="" loading="lazy" decoding="async"></div>
+        <div class="gm-tx"><h3>Kage no Kagami <small data-t="gm.3t">In development</small></h3><p data-t="gm.3">3D ninja duels. Every character is my own design, turned into a 3D model with AI and rigged in a custom Blender pipeline.</p><span class="gm-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span data-t="gm.play">Play now</span></span></div>
+      </a>
     </div>
   </section>
 
@@ -1528,6 +1797,30 @@ footer { color: var(--muted); font-size: 0.85rem; display: flex; justify-content
 <script>
 var T = {
   en: {
+    "nav.web": "Web", "nav.games": "Games",
+    "web.label": "On the web", "web.title": "Products and sites I build end to end", "web.sub": "Beyond the stores, I plan the system, build it and keep it online.",
+    "sp.role": "Founder", "sp.kind": "Free English learning platform for Arabic speakers",
+    "sp.desc": "Listening-first lessons from A1 to C2, a podcast, job interviews and Sada, a voice community where learners can post without their real name. Every lesson is open, with no account needed.",
+    "sp.n1": "lessons", "sp.n2": "podcast episodes", "sp.n3": "interviews", "sp.btn": "Visit spokaly.com",
+    "sys.t": "Designed before the first line of code", "sys.s": "The whole platform runs on Cloudflare's free tiers, at zero running cost.",
+    "sys.a": "Browser", "sys.a2": "Google sign-in, Turnstile, hash-named files cached for good",
+    "sys.b": "One Worker", "sys.b2": "Site, API and role-based admin, with an audit log and Cron Triggers that watch usage",
+    "sys.c": "D1 · core", "sys.c2": "Accounts, content, community", "sys.d": "D1 · progress", "sys.d2": "Each learner's progress, kept apart",
+    "sys.e": "R2 · public", "sys.e2": "Lesson audio straight from the CDN", "sys.f": "R2 · private", "sys.f2": "Voice posts, only through the Worker",
+    "as.role": "Client website", "as.kind": "B2B export website for an Egyptian loofah company",
+    "as.desc": "A catalog in five languages that brings wholesale buyers straight to WhatsApp. The owner runs products, photos and videos from a full admin dashboard, and media is compressed in the browser before upload.",
+    "as.btn": "Visit alasalaexport.com",
+    "ai.label": "Open source", "ai.title": "How I build with AI", "ai.sub": "AI makes me faster. A fixed process keeps the quality. I published mine for anyone to use.",
+    "wf.label": "Claude Code skill", "wf.desc": "Makes AI agents ship code like a careful senior team: the one who writes the code never approves it.",
+    "wf.1": "Plan", "wf.1s": "A planner agent writes the task down, gaps included.", "wf.2": "Implement", "wf.2s": "A fresh agent builds exactly that plan, with tests.",
+    "wf.3": "Quality gate", "wf.3s": "The whole repo is checked, and golden tests compare screens to the design.", "wf.4": "Review", "wf.4s": "An independent agent reads only the pushed PR.",
+    "wf.5": "Merge and hand off", "wf.5s": "Status files are updated, so the next session picks up from there.", "wf.tools": "Tools I use:",
+    "job3.when": "<b>Current</b>Jan 2026 – Present", "job3.title": "Flutter Developer · Self-employed", "job3.where": "My own products and client work",
+    "job3.list": "<li>Design, build and publish social products on my own, from the idea to the store: Hazzoura, a trivia game for the Gulf, and Ansaby, a family social app.</li><li>Founded Spokaly, a free English learning platform for Arabic speakers, and run its system, content and community.</li><li>Build client websites from design to launch, most recently Asalah EG, an export website in five languages.</li>",
+    "gm.label": "Side projects", "gm.title": "And I make games", "gm.sub": "Browser games in Three.js, built with the same AI workflow. Free, in 12 languages, on phone and desktop.", "gm.play": "Play now",
+    "gm.1t": "3D shooter", "gm.1": "Time only moves when you move. Solo waves, online co-op and duels over peer-to-peer WebRTC, with 430+ automated tests.",
+    "gm.2t": "2.5D tactical", "gm.2": "Breach the door in slow motion, then clear the room. 125 levels, with co-op and race modes for two players.",
+    "gm.3t": "In development", "gm.3": "3D ninja duels. Every character is my own design, turned into a 3D model with AI and rigged in a custom Blender pipeline.",
     "nav.work": "Work", "nav.caps": "What I do", "nav.exp": "Experience", "nav.skills": "Skills", "nav.contact": "Contact",
     avail: "Open to new Flutter projects",
     role: "Mobile Application Developer <b>· Flutter &amp; Dart</b>",
@@ -1537,7 +1830,7 @@ var T = {
     "work.label": "Selected work", "work.title": "Scroll through the apps I've shipped",
     "work.sub": "Production apps for enterprises, government events, games and commerce, live on the App Store and Google Play.",
     "caps.label": "What I do", "caps.title": "From the first screen to the store release", "caps.sub": "What I bring to a team, and the apps where you can see it.",
-    "oss.label": "Open source · Flutter app",
+    "oss.label": "Flutter app",
     "oss.desc": "Time and location based reminders with Flutter Map, Geolocator and local notifications. Fully offline with Hive and SharedPreferences, complete EN/AR localization and adaptive RTL layouts. Clean Architecture, feature-first, Cubit.",
     "oss.btn": "View on GitHub",
     "exp.label": "Experience", "exp.title": "Where I've worked",
@@ -1562,6 +1855,30 @@ var T = {
     top: "Top", screen: "screen", name: ["Eslam", "Negm"], alt: "إسلام نجم"
   },
   ar: {
+    "nav.web": "الويب", "nav.games": "الألعاب",
+    "web.label": "على الويب", "web.title": "منتجات ومواقع أبنيها من البداية للنهاية", "web.sub": "خارج المتاجر أيضًا، أخطّط النظام وأبنيه وأبقيه يعمل.",
+    "sp.role": "المؤسّس", "sp.kind": "منصة مجانية لتعلّم الإنجليزية للناطقين بالعربية",
+    "sp.desc": "دروس تبدأ من السمع من مستوى A1 حتى C2، وبودكاست، ومقابلات عمل، ومجتمع «صدى» الصوتي الذي يمكن للمتعلّم أن ينشر فيه دون اسمه الحقيقي. كل الدروس مفتوحة للجميع بلا حساب.",
+    "sp.n1": "درسًا", "sp.n2": "حلقة بودكاست", "sp.n3": "مقابلة", "sp.btn": "زيارة spokaly.com",
+    "sys.t": "صُمّم قبل كتابة أول سطر", "sys.s": "المنصة كلها تعمل على الباقات المجانية في Cloudflare، بتكلفة تشغيل صفر.",
+    "sys.a": "المتصفح", "sys.a2": "دخول بحساب Google، وحماية Turnstile، وملفات مسمّاة بالـ hash تُحفظ في الكاش دائمًا",
+    "sys.b": "Worker واحد", "sys.b2": "الموقع والـ API ولوحة تحكم بصلاحيات، مع سجلّ للعمليات ومهام Cron تراقب الاستهلاك",
+    "sys.c": "D1 · الأساسية", "sys.c2": "الحسابات والمحتوى والمجتمع", "sys.d": "D1 · التقدّم", "sys.d2": "تقدّم كل متعلّم في قاعدة منفصلة",
+    "sys.e": "R2 · عام", "sys.e2": "صوت الدروس مباشرة من الـ CDN", "sys.f": "R2 · خاص", "sys.f2": "التسجيلات الصوتية عبر الـ Worker فقط",
+    "as.role": "موقع لعميل", "as.kind": "موقع تصدير B2B لشركة ليف طبيعي مصرية",
+    "as.desc": "كتالوج بخمس لغات يوصل مشتري الجملة إلى واتساب مباشرة. يدير صاحب الشركة المنتجات والصور والفيديوهات من لوحة تحكم كاملة، وتُضغط الوسائط داخل المتصفح قبل رفعها.",
+    "as.btn": "زيارة alasalaexport.com",
+    "ai.label": "مفتوح المصدر", "ai.title": "كيف أبني بالذكاء الاصطناعي", "ai.sub": "الذكاء الاصطناعي يسرّعني، وخطوات العمل الثابتة تحفظ الجودة. نشرت طريقتي ليستخدمها الجميع.",
+    "wf.label": "مهارة لـ Claude Code", "wf.desc": "تجعل وكلاء الذكاء الاصطناعي يسلّمون الكود كفريق خبير دقيق: من يكتب الكود لا يوافق عليه بنفسه.",
+    "wf.1": "التخطيط", "wf.1s": "وكيل مخطِّط يكتب المهمة كاملة ويحدّد ما ينقصها.", "wf.2": "التنفيذ", "wf.2s": "وكيل جديد ينفّذ الخطة كما هي، مع اختباراتها.",
+    "wf.3": "بوابة الجودة", "wf.3s": "فحص المشروع كله، وGolden tests تقارن الشاشات بالتصميم.", "wf.4": "المراجعة", "wf.4s": "وكيل مستقل لا يقرأ إلا الـ PR المرفوع.",
+    "wf.5": "الدمج والتسليم", "wf.5s": "تُحدَّث ملفات الحالة لتكمل الجلسة التالية من نفس النقطة.", "wf.tools": "الأدوات التي أستخدمها:",
+    "job3.when": "<b>حاليًا</b>يناير 2026 – الآن", "job3.title": "مطوّر Flutter · عمل حر", "job3.where": "منتجاتي الخاصة ومشاريع العملاء",
+    "job3.list": "<li>أصمّم وأبني وأنشر منتجات اجتماعية بمفردي من الفكرة حتى المتجر: حزّورة، لعبة معلومات لدول الخليج، وأنسابي، تطبيق اجتماعي للعائلة.</li><li>أسّست Spokaly، منصة مجانية لتعلّم الإنجليزية للناطقين بالعربية، وأدير نظامها ومحتواها ومجتمعها.</li><li>أبني مواقع العملاء من التصميم حتى الإطلاق، وأحدثها موقع الأصالة للتصدير بخمس لغات.</li>",
+    "gm.label": "مشاريع جانبية", "gm.title": "وأصنع ألعابًا أيضًا", "gm.sub": "ألعاب متصفح بـ Three.js، بنيتها بنفس طريقة العمل مع الذكاء الاصطناعي. مجانية، بـ 12 لغة، على الجوال والكمبيوتر.", "gm.play": "العب الآن",
+    "gm.1t": "تصويب ثلاثي الأبعاد", "gm.1": "الوقت لا يتحرك إلا حين تتحرك. موجات فردية ولعب تعاوني ومبارزات أونلاين عبر WebRTC مباشرة بين اللاعبين، مع أكثر من 430 اختبارًا آليًا.",
+    "gm.2t": "تكتيكية 2.5D", "gm.2": "اقتحم الباب بالحركة البطيئة ثم أخلِ الغرفة. 125 مرحلة، مع طور تعاوني وطور سباق للاعبَين.",
+    "gm.3t": "قيد التطوير", "gm.3": "مبارزات نينجا ثلاثية الأبعاد. كل الشخصيات من تصميمي، حوّلتها إلى مجسمات بالذكاء الاصطناعي وجهّزتها للحركة بأدوات Blender خاصة بي.",
     "nav.work": "الأعمال", "nav.caps": "ماذا أقدّم", "nav.exp": "الخبرة", "nav.skills": "المهارات", "nav.contact": "تواصل",
     avail: "متاح لمشاريع Flutter جديدة",
     role: "مطوّر تطبيقات جوال <b>· Flutter و Dart</b>",
@@ -1571,7 +1888,7 @@ var T = {
     "work.label": "أعمال مختارة", "work.title": "تصفّح التطبيقات التي أطلقتها",
     "work.sub": "تطبيقات منشورة لشركات وفعاليات حكومية وألعاب ومتاجر إلكترونية، ومتاحة على App Store و Google Play.",
     "caps.label": "ماذا أقدّم", "caps.title": "من أول شاشة حتى النشر على المتجر", "caps.sub": "ما أضيفه للفريق، والتطبيقات التي تشهد عليه.",
-    "oss.label": "مفتوح المصدر · تطبيق Flutter",
+    "oss.label": "تطبيق Flutter",
     "oss.desc": "تذكيرات بالوقت والموقع باستخدام Flutter Map وGeolocator والإشعارات المحلية. يعمل بالكامل بدون إنترنت عبر Hive وSharedPreferences، مع ترجمة كاملة للعربية والإنجليزية وواجهات تتكيّف مع اتجاه الكتابة. Clean Architecture وتقسيم حسب الميزات وCubit.",
     "oss.btn": "عرض على GitHub",
     "exp.label": "الخبرة", "exp.title": "أين عملت",
@@ -1615,19 +1932,19 @@ var APPS = [
       desc: "تطبيق واحد ليوم الموظف كاملًا على iPhone وiPad، بدخول يعتمده المسؤول.",
       feats: ["مساعد SELA AI", "دورات SELA Academy", "خدمات وتقارير الموارد البشرية", "حجز الطيران والفنادق والمطاعم", "موجز اجتماعي مع القصص", "تشفير AES/RSA"] } },
   { id: "hajj", name: "Hajj Expo", c: "#6a5fa0", as: AS + "id6753938620", gp: GP + "sa.sela.HajjExpo",
-    en: { tag: "Event", kind: "Official app of the Hajj Conference & Exhibition", note: "Published by the Ministry of Hajj and Umrah",
+    en: { tag: "Event", kind: "Official app of the Hajj Conference & Exhibition", note: "Published by the Ministry of Hajj and Umrah · 10K+ downloads",
       desc: "The event companion for officials and companies from 95+ countries: a digital entry badge, the full agenda, an interactive venue map and a VR tour of the exhibition.",
       feats: ["Digital e-badge with QR code", "Interactive venue map", "Agenda and personal calendar", "VR experience", "Exhibitors and speakers", "Arabic and English"] },
-    arT: { tag: "فعالية", kind: "التطبيق الرسمي لمؤتمر ومعرض الحج", note: "الناشر: وزارة الحج والعمرة",
+    arT: { tag: "فعالية", kind: "التطبيق الرسمي لمؤتمر ومعرض الحج", note: "الناشر: وزارة الحج والعمرة · أكثر من 10 آلاف تنزيل",
       desc: "رفيق الفعالية للمسؤولين والشركات من أكثر من 95 دولة: بطاقة دخول رقمية، والبرنامج كاملًا، وخريطة تفاعلية للمعرض، وجولة بالواقع الافتراضي.",
       feats: ["بطاقة دخول رقمية برمز QR", "خريطة تفاعلية للمعرض", "البرنامج وتقويم شخصي", "تجربة واقع افتراضي", "العارضون والمتحدثون", "بالعربية والإنجليزية"] } },
   { id: "fhe", name: "Falcon & Hunting Exhibition", short: "FHE", c: "#2f6f93", as: AS + "id6751438319", gp: GP + "sa.sela.falconexpo",
-    en: { tag: "Event", kind: "Official app of the Saudi International Falcons and Hunting Exhibition",
+    en: { tag: "Event", kind: "Official app of the Saudi International Falcons and Hunting Exhibition", note: "10K+ downloads",
       desc: "The official guide to one of Saudi Arabia's largest cultural events: discover exhibitors, speakers and workshops, get your tickets and plan your visit on the floor plan.",
-      feats: ["Exhibitor search and filters", "Speakers and workshops", "Tickets in the app", "Floor plan", "Favorites and notifications", "Arabic and English"] },
-    arT: { tag: "فعالية", kind: "التطبيق الرسمي لمعرض الصقور والصيد السعودي الدولي",
+      feats: ["Live falcon and camel auctions", "Exhibitor search and filters", "Speakers and workshops", "Tickets in the app", "Floor plan", "Arabic and English"] },
+    arT: { tag: "فعالية", kind: "التطبيق الرسمي لمعرض الصقور والصيد السعودي الدولي", note: "أكثر من 10 آلاف تنزيل",
       desc: "الدليل الرسمي لواحد من أكبر الأحداث الثقافية في السعودية: اكتشف العارضين والمتحدثين وورش العمل، واحصل على تذاكرك، وخطّط لزيارتك عبر مخطط المعرض.",
-      feats: ["بحث وفلترة العارضين", "المتحدثون وورش العمل", "التذاكر داخل التطبيق", "مخطط المعرض", "المفضلة والإشعارات", "بالعربية والإنجليزية"] } },
+      feats: ["مزادات مباشرة للصقور والإبل", "بحث وفلترة العارضين", "المتحدثون وورش العمل", "التذاكر داخل التطبيق", "مخطط المعرض", "بالعربية والإنجليزية"] } },
   { id: "ansaby", name: "Ansaby", ar: "أنسابي", c: "#2f7d4a", as: AS + "id6762079478", gp: GP + "com.sahers.ansabyApp",
     en: { tag: "Social", kind: "Family tree and family social network",
       desc: "Build your family tree, invite relatives and keep in touch, with Arabic, English and dark mode.",
@@ -1683,8 +2000,8 @@ var CAPS = [
     en: ["Performance and app size", "Memory profiling, smooth long lists, lazy loading and app size reduction with DevTools."],
     ar: ["الأداء وحجم التطبيق", "تحليل الذاكرة، قوائم طويلة سلسة، تحميل عند الحاجة، وتقليل حجم التطبيق باستخدام DevTools."] },
   { apps: [], icon: '<path d="M9 3h6l1 4H8z"/><rect x="4" y="7" width="16" height="14" rx="2"/><path d="M9 13h6"/>',
-    en: ["AI-assisted development", "Claude, Gemini CLI and GitHub Copilot with custom roles and structured prompts, every line reviewed."],
-    ar: ["التطوير بمساعدة الذكاء الاصطناعي", "Claude وGemini CLI وGitHub Copilot بأدوار مخصّصة وأوامر منظّمة، مع مراجعة كل سطر."] }
+    en: ["AI-assisted development", "Claude Code, Antigravity, Codex and GitHub Copilot with custom roles, skills and a quality gate, every line reviewed."],
+    ar: ["التطوير بمساعدة الذكاء الاصطناعي", "Claude Code وAntigravity وCodex وGitHub Copilot بأدوار ومهارات مخصّصة وبوابة جودة، مع مراجعة كل سطر."] }
 ];
 /* ---------- skills lab: every chip is a scene ---------- */
 var FLKW = /^(abstract|async|await|class|const|extends|final|for|implements|in|mixin|on|return|void|with|this|true|false|null)$/;
@@ -1721,6 +2038,7 @@ var FGEAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 var FPHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>';
 var FSRV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="7" rx="2"/><rect x="3.5" y="13.5" width="17" height="7" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg>';
 var FLAME = '<svg viewBox="0 0 24 24"><path d="M5 18.5 8.3 3.7c.1-.5.8-.6 1-.1L12 9l1.7-3.2c.2-.4.8-.4 1 0L19 18.5 12 22.5z" fill="#ffca28"/><path d="M12 22.5 5 18.5l9.7-12.7 4.3 12.7z" fill="#ff9100"/></svg>';
+var FDB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg>';
 var FLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>';
 var FWIFI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 19.5h.01"/></svg>';
 var FWOFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 16a5 5 0 0 1 6 0M12 19.5h.01M3 3l18 18"/></svg>';
@@ -1913,6 +2231,16 @@ var FL = [
       return '<div class="two">' + phone('<b style="color:#fff;text-align:center;margin-top:6px">Go Pro</b><div class="plan"><span>Monthly</span><b>$2.99</b></div><div class="plan"' + at(1) + '><span>Yearly</span><b>$19.99</b></div><div class="cta tap"' + at(2) + ">Continue</div>" +
         '<div class="fsh"' + at(3) + '><span class="face">' + FFACE + '</span><span>Confirm with Face ID</span></div><div class="gp fx"' + at(4) + '><span class="bdg">✓ Purchased</span><b>Pro unlocked</b></div>') +
         '<div class="stk"><span class="lbl">StoreKit 2</span><span class="lbl">Google Play Billing</span><span class="ok fx"' + at(4) + ">receipt verified ✓</span></div></div>";
+    }],
+    ["Paymob", "Card payments for Egypt and the Gulf, confirmed with 3-D Secure.", "دفع بالبطاقات لمصر والخليج، مع تأكيد 3-D Secure.", function () {
+      return '<div class="two">' + phone('<b style="color:#fff;text-align:center;margin-top:6px">Checkout</b><div class="plan"><span>Total</span><b>EGP 450</b></div><div class="plan"' + at(1) + '><span>Visa</span><b>•• 4242</b></div><div class="cta tap"' + at(2) + ">Pay</div>" +
+        '<div class="fsh"' + at(3) + '><span>3-D Secure code</span><b class="num" data-type="4 8 2 1"' + at(3) + '></b></div><div class="gp fx"' + at(4) + '><span class="bdg">✓ Approved</span><b>Order confirmed</b></div>') +
+        '<div class="stk"><span class="lbl">Paymob SDK</span><span class="lbl">card · wallet</span><span class="ok fx"' + at(4) + ">webhook verified ✓</span></div></div>";
+    }],
+    ["Apple Pay / Google Pay", "Checkout with a look or a tap, no card typing.", "الدفع بنظرة أو لمسة، دون كتابة البطاقة.", function () {
+      return '<div class="two">' + phone('<b style="color:#fff;text-align:center;margin-top:6px">Booking</b><div class="plan"><span>Spa · 60 min</span><b>$40</b></div><div class="cta tap" style="background:#fff"' + at(1) + ">" + APPLE.replace("<svg", '<svg style="width:10px;height:10px;vertical-align:-1px"') + " Pay</div>" +
+        '<div class="fsh"' + at(2) + '><span class="face">' + FFACE + '</span><span>Confirm with Face ID</span></div><div class="gp fx"' + at(3) + '><span class="bdg">✓ Paid</span><b>Slot reserved</b></div>') +
+        '<div class="stk"><span class="lbl">Apple Pay · iOS</span><span class="lbl">Google Pay · Android</span><span class="ok fx"' + at(3) + ">token charged ✓</span></div></div>";
     }]
   ] },
   { id: "ui", c: ["UI & navigation", "الواجهات والتنقل"], w2: true, t: ["UI and navigation", "الواجهات والتنقل"], s: [
@@ -1961,6 +2289,10 @@ var FL = [
     ["Deep links", "A shared link opens the exact screen inside the app.", "رابط مُشارَك يفتح الشاشة نفسها داخل التطبيق.", function () {
       return uw('<div class="home">' + ["hazzoura", "sela", "hajj", "fhe", "ansaby", "square"].map(fic).join("") + '</div><div class="spl"' + at(2) + ' data-off="3">' + fic("sela") + '</div><div class="pg" style="top:18px"' + at(3) + '><b style="color:#fff;font-size:10px">Event #42</b><span class="lbl">Riyadh · 9 PM</span>' + frows(["fhe"]) + '<span class="bdg pop"' + at(4) + ">via link ✓</span></div>",
         '<div class="chat"><div class="msg">See you there 👇<br><u class="tap"' + at(1) + ">sela.app/events/42</u></div></div>" + '<span class="lbl">Universal Links · App Links</span>');
+    }],
+    ["Google Maps", "Places near the user, with pins, live location and routes.", "أماكن قريبة من المستخدم، بعلامات وموقع مباشر ومسارات.", function () {
+      return uw('<div class="map"><svg viewBox="0 0 108 210" preserveAspectRatio="none"><path d="M-5 60H115M-5 140H115M30 -5V215M78 -5V215"/><path class="rt2" d="M30 180V140H78V74"' + at(3) + '/></svg><span class="meb fx" style="left:28%;top:86%"' + at(1) + '></span><span class="pin pop" style="left:72%;top:35%"' + at(2) + "></span></div>",
+        code("nearby_map.dart", [[1, "GoogleMap("], [1, "  myLocationEnabled: true,"], [2, "  markers: {Marker(position: salon)},"], [3, "  polylines: {Polyline(points: route)},"], [3, ")"]]) + '<span class="bdg pop"' + at(4) + ">✓ 1.2 km · 4 min</span>");
     }]
   ] },
   { id: "sec", c: ["Security & storage", "الأمان والتخزين"], t: ["Security and storage", "الأمان والتخزين"], s: [
@@ -2007,6 +2339,11 @@ var FL = [
       return '<div class="azh"><i></i>main · #482</div>' + s.map(function (x, i) { return '<div class="stg"><span class="ico"' + at(i + 1) + "></span><span>" + x[0] + '</span><span class="bar"><i' + at(i + 1) + '></i></span><em class="fx"' + at(i + 1) + ">" + x[1] + "</em></div>"; }).join("") +
         '<div class="bot"><span class="bdg pop"' + at(5) + ">✓ succeeded · 6m 12s</span></div>";
     }],
+    ["GitHub Actions", "Checks run on every pull request before it can merge.", "فحوص تعمل على كل pull request قبل دمجه.", function () {
+      var s = [["Analyze", "41s"], ["Test", "1m 12s"], ["Golden", "38s"], ["Build", "2m 20s"]];
+      return '<div class="azh"><i style="background:#2088ff;border-radius:50%"></i>ci.yml · pull_request</div>' + s.map(function (x, i) { return '<div class="stg"><span class="ico"' + at(i + 1) + "></span><span>" + x[0] + '</span><span class="bar"><i' + at(i + 1) + '></i></span><em class="fx"' + at(i + 1) + ">" + x[1] + "</em></div>"; }).join("") +
+        '<div class="bot"><span class="bdg pop"' + at(5) + ">✓ all checks passed</span></div>";
+    }],
     ["Fastlane", "Signing and store uploads in one command.", "التوقيع والرفع للمتاجر بأمر واحد.", function () {
       return term([[1, "fastlane ios release", "$"], [2, "▸ build_app ✓ 3m 41s", "ok"], [3, "▸ upload_to_testflight ✓", "ok"], [4, "fastlane android release", "$"], [5, "▸ upload_to_play_store ✓", "ok"]]) +
         '<div class="stores"><span class="pop"' + at(6) + ">" + APPLE + 'App Store</span><span class="pop"' + at(6) + ">" + PLAY + "Google Play</span></div>";
@@ -2025,14 +2362,53 @@ var FL = [
         '<span class="find" style="left:4px;top:24px;width:30px;height:30px"' + at(1) + "></span></div>" + frows(["sela", "hajj"])) +
         code("", [[1, "await tester.pumpWidget(App());"], [2, "await tester.tap("], [2, "  find.byIcon(Icons.favorite));"], [4, "expect(find.text('42'),"], [4, "  findsOneWidget); // ✓"]]) + "</div>";
     }],
+    ["Golden tests", "Every screen compared to its approved image, pixel by pixel.", "كل شاشة تُقارن بصورتها المعتمدة بكسل ببكسل.", function () {
+      var r = frows(["hazzoura", "sela", "hajj"]);
+      return '<div class="gld"><div class="fx"' + at(1) + ">" + phone(r) + '<span class="lbl">golden</span></div><div class="fx"' + at(2) + ">" + phone(r) + '<span class="lbl">current</span></div><div class="dif fx"' + at(3) + ">" + phone(r) + '<span class="lbl">diff</span></div></div>' +
+        '<div class="bot"><span class="bdg pop"' + at(4) + ">✓ 0.00% changed · light, dark, RTL</span></div>";
+    }],
     ["DevTools profiling", "Janky frames found and fixed, back to a smooth 60 fps.", "اكتشاف الإطارات المتقطعة وإصلاحها، والعودة إلى 60 إطارًا في الثانية.", function () {
       return '<span class="hd">frame chart · build + raster</span><div class="fps"' + at(1) + '><span class="lim"><span>16 ms</span></span>' + FPS.map(function (v) { return v > 100 ? '<i class="j" style="--v:94%"' + at(4) + "></i>" : '<i style="--v:' + Math.round(v * 0.55) + '%"></i>'; }).join("") +
         '<span class="jn fx" style="right:8px;top:2px"' + at(2) + ' data-off="4">jank · 38 ms</span></div>' +
         '<div class="arr fx" style="text-align:left"' + at(3) + ">fix: const widgets + RepaintBoundary</div>" + '<div class="bot"><span class="bdg pop"' + at(5) + ">✓ 60 fps · 0 janky frames</span></div>";
     }]
+  ] },
+  { id: "web", c: ["Web & Cloudflare", "الويب وCloudflare"], w3: true, t: ["Web and Cloudflare", "الويب وCloudflare"], s: [
+    ["TypeScript", "One set of types, shared by the site, the API and the admin.", "أنواع واحدة يتشاركها الموقع والـ API ولوحة التحكم.", function () {
+      return '<div class="lr">' + code("shared/lesson.ts", [[1, "export type Lesson = {"], [1, "  id: number;"], [1, "  level: 'A1' | 'A2' | 'B1';"], [1, "};"]]) +
+        '<div class="rt"><div class="nds">' + ["web", "api", "admin"].map(function (n, i) { return '<span class="bx nw"' + at(i + 2) + ">" + n + "<small>Lesson</small></span>"; }).join("") + '</div><span class="bdg pop"' + at(5) + ">✓ tsc · 0 errors</span></div></div>";
+    }],
+    ["Astro", "Pages rendered on the server, one route for every language.", "صفحات تُجهَّز على الخادم، ومسار واحد لكل اللغات.", function () {
+      return '<div class="lr">' + code("pages/[lang]/index.astro", [[1, "const { lang } = Astro.params;"], [2, "const items = await products(lang);"], [2, "<Catalog items={items} />"]]) +
+        '<div class="rt"><div class="nds">' + ["/ar", "/en", "/fr", "/tr", "/el"].map(function (n, i) { return '<span class="bx nw"' + at(i + 3) + ">" + n + "</span>"; }).join("") + '</div><span class="bdg pop"' + at(8) + ">✓ 5 languages · SSR</span></div></div>";
+    }],
+    ["Cloudflare Workers", "One Worker serves the site and its API from the edge.", "Worker واحد يقدّم الموقع والـ API من أقرب نقطة للمستخدم.", function () {
+      return '<div class="lr">' + term([[1, "wrangler deploy", "$"], [2, "✓ Uploaded spokaly", "ok"], [3, "✓ Deployed to spokaly.com", "ok"]], "terminal") +
+        '<div class="rt"><div class="nds"><span class="bx nw"' + at(4) + ">/lesson/001<small>static</small></span><span class=\"bx nw\"" + at(5) + ">/api/*<small>Hono</small></span><span class=\"bx nw\"" + at(6) + '>/admin<small>roles</small></span></div><span class="bdg pop"' + at(7) + ">✓ 1 Worker</span></div></div>";
+    }],
+    ["D1", "SQL at the edge, with core data and progress in separate databases.", "قاعدة SQL على الشبكة، مع فصل البيانات الأساسية عن تقدّم المتعلّمين.", function () {
+      return '<div class="lr">' + code("progress.sql", [[1, "SELECT lesson, done"], [1, "  FROM progress"], [1, "  WHERE user_id = ?;"]]) +
+        '<div class="rt"><div class="nds"><span class="bx nw">' + FDB + 'core<small>accounts</small></span><span class="bx nw"' + at(2) + ">" + FDB + 'progress<small>per learner</small></span></div><span class="bdg pop"' + at(3) + ">✓ 12 rows</span></div></div>";
+    }],
+    ["R2", "Public audio on the CDN, private recordings behind the Worker.", "الصوت العام على الـ CDN، والتسجيلات الخاصة خلف الـ Worker.", function () {
+      return '<div class="lr">' + code("storage", [[1, "audio/3f9a…c1.mp3"], [1, "// hash name: cached for good"], [3, "voice/81bd…07.webm"], [3, "// served by the Worker only"]]) +
+        '<div class="rt"><div class="nds"><span class="bx nw"' + at(2) + ">" + FSRV + 'public<small>CDN</small></span><span class="bx nw"' + at(4) + ">" + FLOCK + 'private<small>signed in</small></span></div></div></div>';
+    }],
+    ["Turnstile", "Bots are stopped at the form, with no puzzles for people.", "إيقاف الروبوتات عند النموذج، بلا ألغاز للمستخدم.", function () {
+      return '<div class="lr">' + code("api/post.ts", [[3, "const ok = await verify(token);"], [3, "if (!ok) return c.json(err, 403);"]]) +
+        '<div class="rt"><div class="bx cf"><i' + at(2) + '>✓</i>Verify you are human</div><span class="bdg pop"' + at(4) + ">✓ request accepted</span></div></div>";
+    }],
+    ["Cron Triggers", "A check every minute: warn at 70% of a free limit, stop at 85%.", "فحص كل دقيقة: تنبيه عند 70% من الحد المجاني وإيقاف عند 85%.", function () {
+      return '<div class="lr">' + code("wrangler.toml", [[1, "[triggers]"], [1, "crons = ['* * * * *']"]]) +
+        '<div class="rt"><div class="use"><i data-st="2:a 4:b"></i></div><div class="marks"><span class="wrn fx"' + at(3) + '>70% → email the owner</span><span class="bad fx"' + at(5) + ">85% → uploads stop</span></div><span class=\"bdg pop\"" + at(6) + ">✓ the bill stays at $0</span></div></div>";
+    }]
   ] }
 ];
-FL.forEach(function (t) { t.s.forEach(function (s) { s[2] = spaceLatin(s[2]); }); });
+var FL_MORE = [
+  [["AI-assisted development", "التطوير بالذكاء الاصطناعي"], ["Claude Code", "Antigravity (Gemini CLI)", "Codex", "GitHub Copilot", "Custom skills", "Agent workflows"]],
+  [["Games", "الألعاب"], ["Three.js", "JavaScript", "WebRTC", "PWA", "Vite", "Blender"]]
+];
+FL.forEach(function (t) { t.c[1] = spaceLatin(t.c[1]); t.t[1] = spaceLatin(t.t[1]); t.s.forEach(function (s) { s[2] = spaceLatin(s[2]); }); });
 
 function flRun(p, c) {
   var els = Array.prototype.slice.call(p.querySelectorAll("[data-at],[data-off],[data-st]")), max = 0;
@@ -2089,12 +2465,14 @@ function flCtx(g, isLive) {
 function renderSkills() {
   flLoops.forEach(function (l) { l.stop(); }); flLoops = [];
   var d = LANG === "ar" ? 1 : 0;
-  $("skill-text").innerHTML = ["lang", "arch", "state", "net", "fire", "ui", "sec", "money", "ship"].map(function (id) {
+  $("skill-text").innerHTML = ["lang", "arch", "state", "net", "fire", "ui", "sec", "money", "ship", "web"].map(function (id) {
     var t = FL.filter(function (x) { return x.id === id; })[0];
     return '<div class="skill rise"><h3>' + esc(t.c[d]) + '</h3><div class="chips">' + t.s.map(function (x) { return '<span class="chip">' + esc(x[0]) + "</span>"; }).join("") + "</div></div>";
+  }).join("") + FL_MORE.map(function (m) {
+    return '<div class="skill rise"><h3>' + esc(m[0][d]) + '</h3><div class="chips">' + m[1].map(function (x) { return '<span class="chip">' + esc(x) + "</span>"; }).join("") + "</div></div>";
   }).join("");
   $("skill-list").innerHTML = FL.map(function (t) {
-    return '<article class="fl-t rise' + (t.w2 ? " w2" : "") + '"><div class="fl-v k-' + t.id + '" aria-hidden="true" dir="ltr">' +
+    return '<article class="fl-t rise' + (t.w3 ? " w3" : t.w2 ? " w2" : "") + '"><div class="fl-v k-' + t.id + '" aria-hidden="true" dir="ltr">' +
       t.s.map(function (s) { return '<div class="fl-p">' + s[3]() + "</div>"; }).join("") + '</div><div class="fl-tx"><h3>' + esc(t.t[d]) + '</h3><p class="fl-now"></p>' +
       '<div class="chips" role="group" aria-label="' + esc(t.t[d]) + '">' + t.s.map(function (s, i) { return '<button class="chip fl-chip" type="button" data-i="' + i + '" aria-pressed="false">' + esc(s[0]) + "</button>"; }).join("") + "</div></div></article>";
   }).join("");
@@ -2454,7 +2832,7 @@ function layout(ch, p, sway, ip) {
 /* ---------- nav, rail, dock, progress ---------- */
 var dock = $("dock"), railWrap = $("rail-wrap"), progress = $("progress");
 var navLinks = document.querySelectorAll("#nav a");
-var sections = ["work", "capabilities", "experience", "skills", "contact"].map(function (id) { return $(id); });
+var sections = ["work", "web", "capabilities", "experience", "skills", "games", "contact"].map(function (id) { return $(id); });
 var activeId = null, dockOn = null, navHere = null;
 var side = $("side");
 function setActive(id, force) {
@@ -2550,6 +2928,7 @@ function setLang(l, keepScroll) {
   langBox.classList.toggle("is-ar", l === "ar");
   Array.prototype.forEach.call(langBox.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === l)); });
   renderApps(); applyText(); collectChapters(); armReveal();
+  if (!asPicked) showAsalah(l);
   if (O.front) { nowName.textContent = l === "ar" && O.front.ar ? O.front.ar : O.front.name; }
   Array.prototype.forEach.call(document.querySelectorAll("main, .wrap > *"), function (el) { el.classList.remove("swap"); void el.offsetWidth; if (keepScroll) el.classList.add("swap"); });
   measureDecks();
@@ -2574,6 +2953,26 @@ requestAnimationFrame(loop);
   }
   window.addEventListener("load", function () { if (window.requestIdleCallback) requestIdleCallback(warm, { timeout: 1500 }); else setTimeout(warm, 300); });
 })();
+
+/* ---------- web section: Asalah language tabs, install command, game clips ---------- */
+var asPicked = false;
+function showAsalah(l) {
+  $("as-img").src = "img/asalah-" + l + ".webp"; $("as-url").textContent = "alasalaexport.com/" + l;
+  Array.prototype.forEach.call($("as-langs").children, function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-l") === l)); });
+}
+$("as-langs").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { asPicked = true; showAsalah(b.getAttribute("data-l")); } });
+$("wf-copy").addEventListener("click", function () {
+  var btn = this, code = $("wf-code");
+  function say(k) { btn.textContent = T[LANG][k]; setTimeout(function () { btn.textContent = T[LANG]["c.copy"]; }, 1600); }
+  function fallback() { var r = document.createRange(); r.selectNodeContents(code); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); say("pressCopy"); }
+  try { navigator.clipboard.writeText(code.textContent).then(function () { say("copied"); }, fallback); } catch (err) { fallback(); }
+});
+if (!reduce && window.matchMedia("(hover: hover)").matches) Array.prototype.forEach.call(document.querySelectorAll(".gm"), function (g) {
+  var v = g.querySelector("video"); if (!v) return;
+  v.addEventListener("playing", function () { v.classList.add("on"); });
+  g.addEventListener("mouseenter", function () { if (!v.src) v.src = v.getAttribute("data-src"); var p = v.play(); if (p) p.catch(function () {}); });
+  g.addEventListener("mouseleave", function () { v.pause(); v.classList.remove("on"); });
+});
 
 /* ---------- lightbox ---------- */
 var lb = $("lb"), lbImg = $("lb-img"), lbCap = $("lb-cap"), cur = null, idx = 0, lastFocus = null;
